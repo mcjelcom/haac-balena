@@ -2,7 +2,7 @@
 #
 # Both are PINNED: a floating tag would pull a new Home Assistant on any deploy.
 # A template release bumps them deliberately, together with the tests in CI.
-FROM homeassistant/home-assistant:2026.10.2
+FROM homeassistant/home-assistant:2026.10.4
 
 # Audio Control release, pinned to its tag AND the tarball's SHA-256 so a moved
 # tag or a tampered download fails the build instead of shipping.

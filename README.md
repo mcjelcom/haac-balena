@@ -15,7 +15,7 @@ Assistant OS install is simpler.
 
 | | |
 |---|---|
-| Home Assistant | `2026.10.2` (Container) |
+| Home Assistant | `2026.10.4` (Container) |
 | Audio Control | `2.0.14` (download checked against its SHA-256) |
 | Dashboard | **Audio Control** in the sidebar — one card per zone, All Off and Group buttons, built automatically once you add your amplifier |
 | Blueprints | From the same Audio Control release: ready-made automations (all zones off at a time, scheduled zone on, volume limiter, …) under Settings → Automations → Blueprints |
