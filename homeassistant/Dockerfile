@@ -8,8 +8,8 @@ FROM homeassistant/home-assistant:2026.10.4
 # tag or a tampered download fails the build instead of shipping.
 # Bump: change both ARGs together:
 #   curl -sL https://github.com/mcjelcom/ha-audio-control/archive/refs/tags/v<X>.tar.gz | shasum -a 256
-ARG AUDIO_CONTROL_VERSION=2.0.14
-ARG AUDIO_CONTROL_SHA256=693e232b36bdd77ab961af0c25d69f6bb19545a381550ec67a9f0455edac35a8
+ARG AUDIO_CONTROL_VERSION=2.1.0
+ARG AUDIO_CONTROL_SHA256=3a2d1b49ade9df8257a2365ada0d1e8cbe75d90c7a3d189d5a7d6d8cf0ab3c64
 
 RUN wget -q -O /tmp/ac.tgz \
       "https://github.com/mcjelcom/ha-audio-control/archive/refs/tags/v${AUDIO_CONTROL_VERSION}.tar.gz" && \
