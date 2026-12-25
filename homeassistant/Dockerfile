@@ -2,14 +2,14 @@
 #
 # Both are PINNED: a floating tag would pull a new Home Assistant on any deploy.
 # A template release bumps them deliberately, together with the tests in CI.
-FROM homeassistant/home-assistant:2026.10.4
+FROM homeassistant/home-assistant:2026.12.3
 
 # Audio Control release, pinned to its tag AND the tarball's SHA-256 so a moved
 # tag or a tampered download fails the build instead of shipping.
 # Bump: change both ARGs together:
 #   curl -sL https://github.com/mcjelcom/ha-audio-control/archive/refs/tags/v<X>.tar.gz | shasum -a 256
-ARG AUDIO_CONTROL_VERSION=2.1.0
-ARG AUDIO_CONTROL_SHA256=3a2d1b49ade9df8257a2365ada0d1e8cbe75d90c7a3d189d5a7d6d8cf0ab3c64
+ARG AUDIO_CONTROL_VERSION=2.1.1
+ARG AUDIO_CONTROL_SHA256=c6ca4eb4ba62718cef51815b6d97a04e0f7d207b53e20177cf9ba9df128a14e2
 
 RUN wget -q -O /tmp/ac.tgz \
       "https://github.com/mcjelcom/ha-audio-control/archive/refs/tags/v${AUDIO_CONTROL_VERSION}.tar.gz" && \

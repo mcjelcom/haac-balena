@@ -15,11 +15,11 @@ Assistant OS install is simpler.
 
 | | |
 |---|---|
-| Home Assistant | `2026.10.4` (Container) |
-| Audio Control | `2.1.0` (download checked against its SHA-256) |
+| Home Assistant | `2026.12.3` (Container) |
+| Audio Control | `2.1.1` (download checked against its SHA-256) |
 | Dashboard | **Audio Control** in the sidebar — one card per zone, All Off and Group buttons, built automatically once you add your amplifier |
 | Blueprints | From the same Audio Control release: ready-made automations (all zones off at a time, scheduled zone on, volume limiter, …) under Settings → Automations → Blueprints |
-| Matter (optional) | Home Assistant Matter Hub `2.0.59` — **off** until you enable it (below) |
+| Matter (optional) | Home Assistant Matter Hub `2.1.2` — **off** until you enable it (below) |
 | Devices | Raspberry Pi 4 / 5 (64-bit), Raspberry Pi 3 (64-bit) |
 
 One service only. Home Assistant uses host networking so it can find devices on
